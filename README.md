@@ -6,7 +6,7 @@ I build small tools for creators in **Indore, India**. My favorite product test 
 
 A creator knows how their video ends. A viewer sees a title and makes a promise in their head. Cold Open records that promise before the viewer sees the script.
 
-[Try the demo](https://areebuddinsiddiqui174-source.github.io/cold-open/) · [Read the source](https://github.com/areebuddinsiddiqui174-source/cold-open/blob/main/index.html) · [Challenge the design](https://github.com/areebuddinsiddiqui174-source/cold-open/issues)
+[Try the demo](https://areebuddinsiddiqui174-source.github.io/cold-open/index.html) · [Read the source](https://github.com/areebuddinsiddiqui174-source/cold-open/blob/main/index.html) · [Challenge the design](https://github.com/areebuddinsiddiqui174-source/cold-open/issues)
 
 ### Engineering notes
 
